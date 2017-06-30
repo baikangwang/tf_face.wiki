@@ -3,7 +3,7 @@
 ## clone codes from github
 
 ```bash
-~$ git clone https://github.com/wwoo/tf_face.git
+~$ git clone https://github.com/baikangwang/tf_face.git
 ```
 
 ## Install libs
@@ -13,8 +13,6 @@
 ~$ sudo pip install -r requirements.txt
 ~$ cd ~/tf_face/tf/web
 ~$ sudo pip install -t lib -r requirements.txt
-~$ cd ~/tf_face/tf/web_cloudml
-~$ sudo pip install -r requirements.txt
 ```
 
 ## Download data list
