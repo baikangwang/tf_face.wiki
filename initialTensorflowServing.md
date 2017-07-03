@@ -49,6 +49,7 @@ The installer contains the Bazel binary and the required JDK. Some additional li
 
     If you ran the Bazel installer with the `--user` flag as above, the Bazel executable is installed in your `$HOME/bin` directory. It's a good idea to add this directory to your default paths, as follows:
     ```bash
+    echo "source /home/bkwang/.bazel/bin/bazel-complete.bash" > ~/.bashrc
     export PATH="$PATH:$HOME/bin"
     ```
     You can also add this command to your ~/.bashrc file.
