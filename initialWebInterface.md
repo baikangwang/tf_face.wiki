@@ -11,7 +11,7 @@ pip install -t lib -r requirements.txt
 
 ```bash
 cd serving
-ln -s /tf_face tf_models
+ln -s ~/tf_face tf_models
 bazel build tf_models/tf_face/tf/web/predict_serving
 ```
 
@@ -31,7 +31,7 @@ in bazel-bin/tf\_models/tf\_face/tf/web/predict\_serving.runfiles/org\_tensorflo
 
 ```bash
 serving>$ bazel-bin/tf_models/tf_face/tf/web/predict_serving &
-serving>$ bazel-bin/tensorflow_serving/model_servers/tensorflow_model_server --port=9000 --model_name=pubfig --model_base_path=/home/bkwang/face/tf_face/sample_run/models
+serving>$ bazel-bin/tensorflow_serving/model_servers/tensorflow_model_server --port=9000 --model_name=pubfig --model_base_path=/home/bkwang/tf_face/sample_run/models
 ```
 
 ## Access Web interface

@@ -12,7 +12,7 @@
 ~$ cd ~/tf_face/tf/face_extract
 ~$ sudo pip install -r requirements.txt
 ~$ cd ~/tf_face/tf/web
-~$ sudo pip install -t lib -r requirements.txt
+~$ pip install -t lib -r requirements.txt
 ```
 
 ## Download data list

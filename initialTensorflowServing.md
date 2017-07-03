@@ -40,7 +40,7 @@ The installer contains the Bazel binary and the required JDK. Some additional li
     * bazel-0.5.0-jdk7-installer-linux-x86_64.sh: last release compatible with JDK 7.
 1. Run the installer
     ```bash
-    $> chmod +x bazel-0.5.0-installer-linux-x86_64.sh
+    $> chmod +x bazel-0.5.2-installer-linux-x86_64.sh
     $> ./bazel-0.5.0-installer-linux-x86_64.sh --user
     ```
     The `--user` flag installs Bazel to the `$HOME/bin` directory on your system and sets the .bazelrc path to `$HOME/.bazelrc`. Use the `--help` command to see additional installation options.
