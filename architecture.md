@@ -28,8 +28,8 @@ The PubFig database is a large, real-world face dataset consisting of 58,797 ima
 ```bash
 gcloud beta ml local train --package-path=pubfig_export --module-name=pubfig_export.export \
       -- \
-      --num_classes=32 \
-      --valid_batch_size=5
+      --num_classes=33 \
+      --valid_batch_size=264
 ```
 
 ### Output
@@ -40,7 +40,7 @@ gcloud beta ml local train --package-path=pubfig_export --module-name=pubfig_exp
 
 TensorFlow Serving is a flexible, high-performance serving system for machine learning models, designed for production environments.
 
-![if_diagram](tf_diagram.svg)
+![tf_diagram](tf_diagram.svg)
 
 ```bash
 bazel-bin/tensorflow_serving/model_servers/tensorflow_model_server --port=9000 --model_name=pubfig --model_base_path=/home/bkwang/tf_face/sample_run/models
