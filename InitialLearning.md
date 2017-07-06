@@ -101,7 +101,7 @@ gcloud beta ml local train --package-path=pubfig_export --module-name=pubfig_exp
 
 * __ValueError: Only call `softmax_cross_entropy_with_logits` with named arguments (labels=..., logits=..., ...)__
     ```python
-    tf.nn.softmax_cross_entropy_with_logits(__logits__ = yPredbyNN, __labels__=Y)
+    tf.nn.softmax_cross_entropy_with_logits(logits = yPredbyNN, labels=Y)
     ```
 
 ## check model
