@@ -94,7 +94,7 @@ mv data /tmp
 
 ```bash
 cd tf
-gcloud beta ml local train --package-path=pubfig_export --module-name=pubfig_export.export \
+gcloud ml-engine local train --package-path=pubfig_export --module-name=pubfig_export.export \
 --num_classes=33 \
 --valid_batch_size=264
 ```
